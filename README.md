@@ -1,4 +1,4 @@
-# bicliques
+# Bicliques
 
 Programs for computing polynomials related to the chromatic polynomial of bicliques, as defined in my Master's thesis (see https://hdl.handle.net/10289/9367).
 
